@@ -1,0 +1,31 @@
+# GraphQL schema first
+directive @key(fields: String!) on OBJECT | INTERFACE
+directive @extends on OBJECT | INTERFACE
+directive @external on FIELD_DEFINITION
+directive @requires(fields: String!) on FIELD_DEFINITION
+directive @provides(fields: String!) on FIELD_DEFINITION
+
+extend type Mutation {
+  createPost(input: CreatePostInput!): Post!
+}
+
+type Post @key(fields: "id") {
+  id: ID!
+  title: String!
+  content: String!
+  authorId: ID!
+  author: User!
+  createdAt: String!
+  published: Boolean!
+}
+
+extend type User @key(fields: "id") {
+  id: ID! @external
+}
+
+input CreatePostInput {
+  title: String!
+  content: String!
+  authorId: ID!
+  published: Boolean!
+}
