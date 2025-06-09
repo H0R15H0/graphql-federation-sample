@@ -17,7 +17,7 @@ async function startServer() {
 
   const PORT = process.env.PORT || 4001;
   app.listen(PORT, () => {
-    console.log(`🚀 Post service ready at http://localhost:${PORT}${server.graphqlPath}`);
+    console.log(`🚀 User service ready at http://localhost:${PORT}${server.graphqlPath}`);
   });
 }
 
