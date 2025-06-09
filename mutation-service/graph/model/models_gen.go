@@ -22,9 +22,13 @@ type Post struct {
 	Published bool   `json:"published"`
 }
 
+func (Post) IsEntity() {}
+
 type Query struct {
 }
 
 type User struct {
 	ID string `json:"id"`
 }
+
+func (User) IsEntity() {}
