@@ -7,7 +7,7 @@ async function startServer() {
     serviceList: [
       { name: 'user-service', url: 'http://localhost:4001/graphql' },
       { name: 'post-service', url: 'http://localhost:4002/graphql' },
-      { name: 'host-service', url: 'http://localhost:4003/graphql' },
+      { name: 'mutation-service', url: 'http://localhost:4003/graphql' },
     ],
     buildService({ url }) {
       return new (require('@apollo/gateway')).RemoteGraphQLDataSource({ url });
