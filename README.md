@@ -2,6 +2,8 @@
 
 このプロジェクトは、GraphQL Federationを使用して3つのサブグラフを統合したFederationサーバーの実装例です。
 
+- [ ] schema registry
+
 ## アーキテクチャ
 
 ### サービス構成
